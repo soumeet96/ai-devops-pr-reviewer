@@ -1,0 +1,16 @@
+FROM ubuntu:latest
+
+RUN apt-get update
+RUN apt-get install -y curl python3
+
+WORKDIR /app
+
+COPY . .
+
+ENV DB_PASSWORD=example-password
+
+USER root
+
+EXPOSE 8080
+
+CMD ["python3", "app.py"]
