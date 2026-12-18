@@ -13,6 +13,35 @@ flowchart TD
  F --> G[Separate scanner JSON]
 ```
 
+## Demo & Results
+
+### 1. Automated GitHub Actions Workflow
+
+The infrastructure review pipeline runs automatically
+when a pull request is created or updated.
+
+The demonstration workflow completed successfully
+in **2 minutes and 9 seconds**.
+
+![GitHub Actions Workflow](docs/screenshots/github-actions-success.png)
+
+[View successful workflow execution](https://github.com/soumeet96/ai-devops-pr-reviewer/actions/runs/50018797780)
+
+### 2. AI-Powered Infrastructure Analysis
+
+Ollama and Qwen3 analyze infrastructure configurations,
+generating Pydantic-validated findings with severity,
+supporting evidence and remediation recommendations.
+
+![AI Review Output](docs/screenshots/ai-review-output.png)
+
+### 3. Trivy Misconfiguration Scanning
+
+Trivy complements the LLM-generated advisory findings
+with deterministic infrastructure misconfiguration checks.
+
+![Trivy Scan Output](docs/screenshots/trivy-scan-output.png)
+
 ## Local setup
 Python 3.12, Git, Ollama and optionally Trivy. Start Ollama and pull `qwen3:4b`.
 ```bash
