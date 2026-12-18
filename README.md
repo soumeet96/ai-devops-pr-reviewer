@@ -62,3 +62,9 @@ The PR workflow uses an ephemeral GitHub-hosted runner with read-only token perm
 
 ## Limitations and security
 Schema validation does not verify factual correctness. Diff context is incomplete. Prompt injection remains possible; prompts are not a security boundary. Filename exclusions and input limits reduce exposure but do not detect all secrets. Use synthetic or approved sanitized inputs only; inspect output before sharing. CI artifacts may contain sensitive evidence if real infrastructure is scanned. No automatic deployment blocking or remediation. No accuracy or performance claims until evaluated. Failed reviews are recorded separately and return nonzero. The Trivy workflow version and live integration require verification on GitHub.
+
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-Qwen3%204B-black)
+![Pydantic](https://img.shields.io/badge/Pydantic-Validation-E92063?logo=pydantic)
+![Trivy](https://img.shields.io/badge/Trivy-Security-1904DA?logo=trivy)
+![GitHub Actions](https://github.com/soumeet96/ai-devops-pr-reviewer/actions/workflows/review.yml/badge.svg)
